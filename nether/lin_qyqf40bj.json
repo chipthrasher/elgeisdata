@@ -1,0 +1,15 @@
+{
+  "type": "Feature",
+  "id": "lin_qyqf40bj",
+  "properties": {
+    "entities": ["ent_pm22mu14"],
+    "name": "Wohsahill Archipelago"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [-111, -465],
+      [-100, -465]
+    ]
+  }
+}

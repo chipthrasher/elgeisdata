@@ -1,0 +1,12 @@
+{
+  "type": "Feature",
+  "id": "pnt_2ji69faj",
+  "properties": {
+    "entities": ["ent_pm22mu14"],
+    "name": "Polar Town"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [29, -433]
+  }
+}

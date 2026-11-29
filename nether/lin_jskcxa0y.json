@@ -1,0 +1,16 @@
+{
+  "type": "Feature",
+  "id": "lin_jskcxa0y",
+  "properties": {
+    "entities": ["ent_pm22mu14"],
+    "name": "Polar Town"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [29, -433],
+      [14, -433],
+      [0, -433]
+    ]
+  }
+}

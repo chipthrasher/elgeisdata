@@ -1,0 +1,12 @@
+{
+  "type": "Feature",
+  "id": "pnt_t0ec7nku",
+  "properties": {
+    "entities": ["ent_pm22mu14"],
+    "name": "Wohsahill Archipelago"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [-111, -465]
+  }
+}
