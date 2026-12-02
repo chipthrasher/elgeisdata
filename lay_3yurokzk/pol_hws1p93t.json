@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "id": "pol_hws1p93t",
+  "properties": {
+    "description": "An unknown settlement southwest of Fjall",
+    "name": "Unknown settlement"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [-1181, -1281],
+        [-1265, -1257],
+        [-1290, -1208],
+        [-1235, -1151],
+        [-1166, -1136],
+        [-1106, -1151],
+        [-1103, -1215],
+        [-1181, -1281]
+      ]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Feature",
+  "id": "pol_jfn5276a",
+  "properties": {
+    "description": "An unknown settlement west of Fjall",
+    "name": "Unknown settlement"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [-1476, -1870],
+        [-1364, -1870],
+        [-1328, -1788],
+        [-1378, -1726],
+        [-1461, -1770],
+        [-1508, -1803],
+        [-1514, -1843],
+        [-1476, -1870]
+      ]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "id": "pol_fi1lxzl8",
+  "properties": {
+    "description": "An unknown settlement east of Fijal",
+    "name": "Unknown settlement"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [-391, -1504],
+        [-304, -1495],
+        [-292, -1432],
+        [-320, -1383],
+        [-418, -1352],
+        [-471, -1364],
+        [-474, -1416],
+        [-446, -1469],
+        [-391, -1504]
+      ]
+    ]
+  }
+}

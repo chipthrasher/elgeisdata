@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "id": "pol_rqp2rmqq",
+  "properties": {
+    "color": "#151d67",
+    "description": "The former capital of Vailan",
+    "name": "Fjall (Roughly)"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [-998, -1248],
+        [-1096, -1324],
+        [-1130, -1419],
+        [-1045, -1508],
+        [-1002, -1562],
+        [-827, -1584],
+        [-744, -1509],
+        [-740, -1406],
+        [-764, -1339],
+        [-799, -1253],
+        [-998, -1248]
+      ]
+    ]
+  }
+}

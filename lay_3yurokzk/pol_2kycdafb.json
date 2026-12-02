@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "id": "pol_2kycdafb",
+  "properties": {
+    "description": "Unknown city(ies) north of Fjall",
+    "name": "Unknown city(ies)"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [-1003, -1649],
+        [-865, -1680],
+        [-800, -1759],
+        [-825, -1862],
+        [-922, -1894],
+        [-975, -1880],
+        [-1004, -2012],
+        [-1077, -1992],
+        [-1140, -1814],
+        [-1166, -1735],
+        [-1073, -1756],
+        [-1003, -1649]
+      ]
+    ]
+  }
+}

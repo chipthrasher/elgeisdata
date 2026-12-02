@@ -1,0 +1,36 @@
+{
+  "type": "Feature",
+  "id": "pol_2azc9xcw",
+  "properties": {
+    "description": "Unknown settlement(s) southeast of Properpolis containing the Dwarf island and Medoh portals",
+    "name": "Unknown settlement(s)"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [21, 193],
+        [87, 164],
+        [174, 194],
+        [202, 226],
+        [232, 276],
+        [248, 292],
+        [274, 344],
+        [286, 388],
+        [286, 440],
+        [280, 456],
+        [242, 474],
+        [178, 479],
+        [29, 525],
+        [-46, 519],
+        [-64, 449],
+        [-82, 397],
+        [-118, 280],
+        [-154, 239],
+        [-127, 191],
+        [-51, 173],
+        [21, 193]
+      ]
+    ]
+  }
+}
