@@ -1,0 +1,25 @@
+{
+  "id": "lay_7m4g6hvk",
+  "description": "A map showing the aproximate city locatons within STRVM",
+  "dimension": "overworld",
+  "fields": [
+    {
+      "type": "text",
+      "key": "name",
+      "label": "Name"
+    },
+    {
+      "type": "text",
+      "key": "description",
+      "label": "Description"
+    },
+    {
+      "type": "color",
+      "description": "What color it is on the map",
+      "key": "color",
+      "label": "Color"
+    }
+  ],
+  "name": "STRVM cities",
+  "titleField": "name"
+}
