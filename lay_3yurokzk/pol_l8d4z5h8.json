@@ -1,0 +1,34 @@
+{
+  "type": "Feature",
+  "id": "pol_l8d4z5h8",
+  "properties": {
+    "description": "This is Rhett Island, it is unknown if this is a city within STRVM or what it's borders may be",
+    "name": "Unknown city/Rhett Island"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [-195, 403],
+        [-151, 414],
+        [-115, 470],
+        [-102, 561],
+        [-135, 655],
+        [-18, 727],
+        [-16, 775],
+        [-36, 789],
+        [-64, 825],
+        [-92, 889],
+        [-136, 933],
+        [-150, 941],
+        [-322, 904],
+        [-464, 867],
+        [-490, 764],
+        [-539, 634],
+        [-471, 503],
+        [-350, 426],
+        [-195, 403]
+      ]
+    ]
+  }
+}

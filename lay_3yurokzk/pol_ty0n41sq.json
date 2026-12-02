@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "id": "pol_ty0n41sq",
+  "properties": {
+    "description": "A settlement in STRVM with the portal named Rhett Tropical. Unknown borders or true city name",
+    "name": "Unknown city"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [-995, 652],
+        [-957, 655],
+        [-922, 688],
+        [-907, 718],
+        [-921, 770],
+        [-913, 803],
+        [-993, 820],
+        [-1104, 827],
+        [-1154, 773],
+        [-1087, 752],
+        [-1073, 695],
+        [-995, 652]
+      ]
+    ]
+  }
+}
