@@ -1,0 +1,29 @@
+{
+  "type": "Feature",
+  "id": "pol_t712yd8c",
+  "properties": {
+    "color": "#664c33",
+    "description": "The former capital city of the Redania region",
+    "name": "Zolotow"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [-190, -1927],
+        [-198, -1933],
+        [-208, -1959],
+        [-222, -1963],
+        [-256, -1995],
+        [-287, -2007],
+        [-399, -2011],
+        [-411, -1916],
+        [-320, -1811],
+        [-287, -1781],
+        [-140, -1783],
+        [-156, -1925],
+        [-190, -1927]
+      ]
+    ]
+  }
+}

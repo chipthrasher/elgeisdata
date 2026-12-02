@@ -1,0 +1,30 @@
+{
+  "type": "Feature",
+  "id": "pol_5qlom4dj",
+  "properties": {
+    "color": "#d1b1a1",
+    "description": "The academy of magic and other studies in Northern STRVM",
+    "name": "Kitakafu"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [744, -1676],
+        [882, -1692],
+        [886, -1578],
+        [867, -1573],
+        [829, -1573],
+        [796, -1577],
+        [756, -1581],
+        [748, -1610],
+        [736, -1614],
+        [737, -1623],
+        [730, -1628],
+        [731, -1645],
+        [742, -1658],
+        [744, -1676]
+      ]
+    ]
+  }
+}

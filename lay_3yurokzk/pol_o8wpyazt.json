@@ -1,0 +1,36 @@
+{
+  "type": "Feature",
+  "id": "pol_o8wpyazt",
+  "properties": {
+    "color": "#7f3fb2",
+    "description": "The combined area of the underground cities Oarth and New Oarth",
+    "name": "Oarth/New Oarth cave city"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [565, -1695],
+        [594, -1676],
+        [630, -1677],
+        [661, -1672],
+        [692, -1673],
+        [714, -1679],
+        [745, -1690],
+        [758, -1710],
+        [764, -1740],
+        [763, -1782],
+        [750, -1811],
+        [725, -1827],
+        [694, -1841],
+        [648, -1839],
+        [624, -1830],
+        [587, -1820],
+        [560, -1808],
+        [550, -1780],
+        [540, -1741],
+        [565, -1695]
+      ]
+    ]
+  }
+}
