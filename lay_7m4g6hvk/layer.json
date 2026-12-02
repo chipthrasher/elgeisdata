@@ -1,25 +1,14 @@
 {
   "id": "lay_7m4g6hvk",
-  "description": "A map showing the aproximate city locatons within STRVM",
+  "description": "A bug caused by poor internet duplicating a create new layer request",
   "dimension": "overworld",
   "fields": [
     {
       "type": "text",
-      "key": "name",
-      "label": "Name"
-    },
-    {
-      "type": "text",
-      "key": "description",
-      "label": "Description"
-    },
-    {
-      "type": "color",
-      "description": "What color it is on the map",
-      "key": "color",
-      "label": "Color"
+      "key": "field",
+      "label": "."
     }
   ],
-  "name": "STRVM cities",
-  "titleField": "name"
+  "name": "Please remove",
+  "titleField": "field"
 }
