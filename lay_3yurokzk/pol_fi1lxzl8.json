@@ -2,8 +2,9 @@
   "type": "Feature",
   "id": "pol_fi1lxzl8",
   "properties": {
-    "description": "An unknown settlement east of Fijal",
-    "name": "Unknown settlement"
+    "color": "#3c48b9",
+    "description": "A small settlement east of Fijal",
+    "name": "Arcadia"
   },
   "geometry": {
     "type": "Polygon",

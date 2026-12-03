@@ -2,8 +2,9 @@
   "type": "Feature",
   "id": "pol_0aqq7ysy",
   "properties": {
-    "description": "An unknown settlement(s) south of Strah",
-    "name": "Unknown settlement(s)"
+    "color": "#0f1ea3",
+    "description": "Vailan Governmental University of the Liberal Arts, Dovan Desert",
+    "name": "VGULADD"
   },
   "geometry": {
     "type": "Polygon",

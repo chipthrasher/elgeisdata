@@ -2,23 +2,25 @@
   "type": "Feature",
   "id": "pol_2kycdafb",
   "properties": {
-    "description": "Unknown city(ies) north of Fjall",
-    "name": "Unknown city(ies)"
+    "color": "#639419",
+    "description": "Large city north of Fjall, formerly known as Bejrg",
+    "name": "Llyne"
   },
   "geometry": {
     "type": "Polygon",
     "coordinates": [
       [
         [-1003, -1649],
+        [-934, -1657],
         [-865, -1680],
         [-800, -1759],
         [-825, -1862],
         [-922, -1894],
         [-975, -1880],
-        [-1004, -2012],
-        [-1077, -1992],
-        [-1140, -1814],
-        [-1166, -1735],
+        [-1037, -1863],
+        [-1113, -1842],
+        [-1120, -1812],
+        [-1164, -1745],
         [-1073, -1756],
         [-1003, -1649]
       ]

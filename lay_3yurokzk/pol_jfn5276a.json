@@ -2,8 +2,9 @@
   "type": "Feature",
   "id": "pol_jfn5276a",
   "properties": {
-    "description": "An unknown settlement west of Fjall",
-    "name": "Unknown settlement"
+    "color": "#f7e9a3",
+    "description": "A small birch village northwest of Fjall",
+    "name": "Birchtown"
   },
   "geometry": {
     "type": "Polygon",
