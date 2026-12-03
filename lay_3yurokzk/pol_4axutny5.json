@@ -2,8 +2,9 @@
   "type": "Feature",
   "id": "pol_4axutny5",
   "properties": {
-    "description": "If you have any information on this settlement, please feel free to propose an edit to the area",
-    "name": "Unknown settlement in STRVM"
+    "color": "#472f12",
+    "description": "A tower city in Southeastern STRVM",
+    "name": "Minas Tirith"
   },
   "geometry": {
     "type": "Polygon",
