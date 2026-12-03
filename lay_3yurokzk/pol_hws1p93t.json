@@ -2,8 +2,9 @@
   "type": "Feature",
   "id": "pol_hws1p93t",
   "properties": {
-    "description": "An unknown settlement southwest of Fjall",
-    "name": "Unknown settlement"
+    "color": "#5f3cbe",
+    "description": "This is an unnamed settlement created during year __ in Vailan, southwest of Fjall.",
+    "name": "Unnamed settlement"
   },
   "geometry": {
     "type": "Polygon",
