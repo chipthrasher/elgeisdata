@@ -4,7 +4,7 @@
   "properties": {
     "description": "Portal for the cities of Orth, New Orth, and Kitakafu",
     "entities": ["ent_eg58x41r"],
-    "name": "New Orth"
+    "name": "New Oarth"
   },
   "geometry": {
     "type": "GeometryCollection",
