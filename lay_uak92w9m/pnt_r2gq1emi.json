@@ -1,0 +1,12 @@
+{
+  "type": "Feature",
+  "id": "pnt_r2gq1emi",
+  "properties": {
+    "description": "The first TOB to be constructed. Also hosts Mariages",
+    "name": "Love Tower of Babel"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [805, -1369]
+  }
+}
