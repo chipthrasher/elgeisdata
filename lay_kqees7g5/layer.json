@@ -1,0 +1,25 @@
+{
+  "id": "lay_kqees7g5",
+  "description": "The stretch of temperate forests located in the northern, uninhabited regions of Kseniya.",
+  "dimension": "overworld",
+  "fields": [
+    {
+      "type": "text",
+      "key": "name",
+      "label": "Name"
+    },
+    {
+      "type": "text",
+      "key": "description",
+      "label": "Description"
+    },
+    {
+      "type": "color",
+      "description": "What color it is on the map",
+      "key": "color",
+      "label": "Color"
+    }
+  ],
+  "name": "Northern Territories",
+  "titleField": "name"
+}
