@@ -1,0 +1,21 @@
+{
+  "type": "Feature",
+  "id": "pol_ogiuulc7",
+  "properties": {
+    "color": "#9126e8",
+    "description": "temp description",
+    "name": "Testing"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [634, -2002],
+        [504, -1963],
+        [598, -1874],
+        [724, -1935],
+        [634, -2002]
+      ]
+    ]
+  }
+}
