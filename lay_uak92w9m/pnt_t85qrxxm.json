@@ -1,0 +1,12 @@
+{
+  "type": "Feature",
+  "id": "pnt_t85qrxxm",
+  "properties": {
+    "description": "The ninth TOB to be constructed",
+    "name": "EDGE Tower of Babel"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [2985, -2987]
+  }
+}

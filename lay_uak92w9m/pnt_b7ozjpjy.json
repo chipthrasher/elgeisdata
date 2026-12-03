@@ -1,0 +1,13 @@
+{
+  "type": "Feature",
+  "id": "pnt_b7ozjpjy",
+  "properties": {
+    "description": "The fourteenth TOB to be constructed",
+    "name": "Drill Tower of Babel",
+    "parkorChallenge": true
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [-2817, -75]
+  }
+}

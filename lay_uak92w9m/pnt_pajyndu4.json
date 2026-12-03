@@ -1,0 +1,12 @@
+{
+  "type": "Feature",
+  "id": "pnt_pajyndu4",
+  "properties": {
+    "description": "A TOB who's name order of construction, and completion status, is unknown",
+    "name": "Unfinished TOB"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [-3988, 3988]
+  }
+}

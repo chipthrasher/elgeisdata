@@ -1,0 +1,12 @@
+{
+  "type": "Feature",
+  "id": "pnt_piqv4po8",
+  "properties": {
+    "description": "The eleventh TOB to be constructed",
+    "name": "NEST Tower of Babel"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [-773, -2238]
+  }
+}

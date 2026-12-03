@@ -1,0 +1,13 @@
+{
+  "type": "Feature",
+  "id": "pnt_twa6md4s",
+  "properties": {
+    "description": "The tenth TOB to be constructed.",
+    "name": "GANG Tower of Babel",
+    "parkorChallenge": true
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [-2988, -2988]
+  }
+}

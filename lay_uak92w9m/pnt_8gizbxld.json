@@ -1,0 +1,13 @@
+{
+  "type": "Feature",
+  "id": "pnt_8gizbxld",
+  "properties": {
+    "description": "The 2nd TOB to be constructed.",
+    "name": "LOST Tower of Babel",
+    "parkorChallenge": true
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [-1103, -1157]
+  }
+}

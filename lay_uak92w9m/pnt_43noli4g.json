@@ -1,0 +1,13 @@
+{
+  "type": "Feature",
+  "id": "pnt_43noli4g",
+  "properties": {
+    "description": "The thirteenth TOB to be constructed",
+    "name": "HAND Tower of Babel",
+    "parkorChallenge": true
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [-2984, -381]
+  }
+}

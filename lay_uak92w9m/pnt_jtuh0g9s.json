@@ -1,0 +1,13 @@
+{
+  "type": "Feature",
+  "id": "pnt_jtuh0g9s",
+  "properties": {
+    "description": "The fifth TOB to be constructed.",
+    "name": "HOPE Tower of Babel",
+    "parkorChallenge": true
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [1212, -2698]
+  }
+}

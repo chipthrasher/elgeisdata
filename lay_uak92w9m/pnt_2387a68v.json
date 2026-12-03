@@ -1,0 +1,12 @@
+{
+  "type": "Feature",
+  "id": "pnt_2387a68v",
+  "properties": {
+    "description": "A TOB who's name and order of construction is unknown",
+    "name": "Unknown TOB (4000, -4000)"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [3988, -3990]
+  }
+}

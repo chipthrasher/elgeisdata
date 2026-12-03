@@ -1,0 +1,13 @@
+{
+  "type": "Feature",
+  "id": "pnt_8lq5s85v",
+  "properties": {
+    "description": "The eighth TOB to be constructed",
+    "name": "MESA Tower of Babel",
+    "parkorChallenge": true
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [832, 413]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "Feature",
+  "id": "pnt_42tl6ql6",
+  "properties": {
+    "description": "The fourth TOB to be constructed.",
+    "name": "LONE Tower of Babel",
+    "parkorChallenge": true
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [-2990, 2987]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "Feature",
+  "id": "pnt_otnarn4f",
+  "properties": {
+    "description": "The seventh TOB to be constructed",
+    "name": "REST Tower of Babel",
+    "parkorChallenge": true
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [2986, 2985]
+  }
+}

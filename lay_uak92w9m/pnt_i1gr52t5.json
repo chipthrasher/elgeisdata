@@ -1,0 +1,13 @@
+{
+  "type": "Feature",
+  "id": "pnt_i1gr52t5",
+  "properties": {
+    "description": "The twelfth TOB to be constructed.",
+    "name": "ZERO Tower of Babel",
+    "parkorChallenge": true
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [-2, -1]
+  }
+}

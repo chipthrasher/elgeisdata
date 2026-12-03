@@ -1,0 +1,12 @@
+{
+  "type": "Feature",
+  "id": "pnt_bwgkd2i6",
+  "properties": {
+    "description": "The sixth TOB to be constructed.",
+    "name": "SUNK Tower of Babel"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [-1069, 1357]
+  }
+}
