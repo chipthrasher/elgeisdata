@@ -2,8 +2,9 @@
   "type": "Feature",
   "id": "pol_2azc9xcw",
   "properties": {
-    "description": "Unknown settlement(s) southeast of Properpolis containing the Dwarf island and Medoh portals",
-    "name": "Unknown settlement(s)"
+    "color": "#1d6e12",
+    "description": "The main island of Fianna",
+    "name": "Dwarf Island"
   },
   "geometry": {
     "type": "Polygon",
