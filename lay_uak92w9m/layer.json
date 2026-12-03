@@ -16,6 +16,13 @@
       "label": "Description"
     },
     {
+      "type": "flag",
+      "description": "Does this TOB contain a parkor challenge to reach it's peak",
+      "key": "parkorChallenge",
+      "label": "Parkor Challenge?",
+      "ring": true
+    },
+    {
       "type": "color",
       "description": "What color it is on the map",
       "key": "color",
