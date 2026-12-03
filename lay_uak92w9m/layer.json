@@ -1,15 +1,17 @@
 {
   "id": "lay_uak92w9m",
-  "description": "Shows te locations of the various Towers of Babel (TOB) across the world",
+  "description": "Shows the locations of the various Towers of Babel (TOB) across the world",
   "dimension": "overworld",
   "fields": [
     {
       "type": "text",
+      "description": "Tower of Babel name",
       "key": "name",
       "label": "Name"
     },
     {
       "type": "text",
+      "description": "Tower construction order and fun facts",
       "key": "description",
       "label": "Description"
     },
