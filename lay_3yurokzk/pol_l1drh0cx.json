@@ -1,0 +1,21 @@
+{
+  "type": "Feature",
+  "id": "pol_l1drh0cx",
+  "properties": {
+    "color": "#982f2f",
+    "description": "Tryign to make this work",
+    "name": "Bosh"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [1159, -956],
+        [1158, -767],
+        [967, -766],
+        [969, -955],
+        [1159, -956]
+      ]
+    ]
+  }
+}
