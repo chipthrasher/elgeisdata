@@ -2,8 +2,9 @@
   "type": "Feature",
   "id": "pol_de6hnue4",
   "properties": {
-    "description": "This is an unknown city in STRVM with no known nether portal or borders.",
-    "name": "Unknown city"
+    "color": "#cfcfcf",
+    "description": "Destination hotel owned and operated by the Yothighs Family, tycoons whose fortunes come from ClapYoThighs' Raider Ale Company.",
+    "name": "Yothighs Estate"
   },
   "geometry": {
     "type": "Polygon",

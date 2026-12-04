@@ -1,0 +1,40 @@
+{
+  "type": "Feature",
+  "id": "pol_p7oj4okz",
+  "properties": {
+    "color": "#9b47d3",
+    "description": "Brewing giant in the Properpolis scene, with an array of proprietary wines and other beverages. #1 Producer of Fungal Sacrament in Elgeis.",
+    "name": "Raider Ale Co."
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [-405, -208],
+        [-399, -200],
+        [-363, -180],
+        [-360, -169],
+        [-369, -154],
+        [-352, -139],
+        [-344, -147],
+        [-304, -146],
+        [-310, -108],
+        [-328, -103],
+        [-360, -88],
+        [-399, -89],
+        [-398, -54],
+        [-444, -54],
+        [-446, -40],
+        [-461, -16],
+        [-486, -20],
+        [-483, -33],
+        [-470, -80],
+        [-479, -122],
+        [-441, -149],
+        [-441, -189],
+        [-406, -202],
+        [-405, -208]
+      ]
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "type": "Feature",
+  "id": "pol_ce2yb92o",
+  "properties": {
+    "color": "#84ff84",
+    "description": "Western Hummite settlement of incredible geopolitical significance. Built by argetlam04.",
+    "name": "Iris"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [-767, -472],
+        [-783, -472],
+        [-791, -464],
+        [-795, -440],
+        [-809, -436],
+        [-835, -410],
+        [-835, -398],
+        [-809, -372],
+        [-789, -368],
+        [-789, -338],
+        [-771, -312],
+        [-769, -302],
+        [-733, -298],
+        [-733, -386],
+        [-737, -394],
+        [-737, -420],
+        [-733, -430],
+        [-767, -472]
+      ]
+    ]
+  }
+}
