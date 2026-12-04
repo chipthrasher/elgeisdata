@@ -1,0 +1,40 @@
+{
+  "type": "Feature",
+  "id": "pol_hkr7piiy",
+  "properties": {
+    "color": "#c07495",
+    "description": "Ancient mercantile settlement turned Fungal Research Center. Settled in 2019, the isle served as a nucleation site for the eruption of the Fungal Concordant religion harnessing the hearts and minds of the Hummites.",
+    "name": "Goatwear Island"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [-2146, 1207],
+        [-2086, 1167],
+        [-2027, 1149],
+        [-2011, 1139],
+        [-1945, 1069],
+        [-1927, 1079],
+        [-1869, 1095],
+        [-1779, 1095],
+        [-1753, 1103],
+        [-1677, 1155],
+        [-1657, 1187],
+        [-1615, 1231],
+        [-1565, 1319],
+        [-1545, 1381],
+        [-1567, 1409],
+        [-1619, 1441],
+        [-1645, 1463],
+        [-1671, 1477],
+        [-1707, 1481],
+        [-1731, 1495],
+        [-1751, 1525],
+        [-1749, 1567],
+        [-1971, 1608],
+        [-2146, 1207]
+      ]
+    ]
+  }
+}
