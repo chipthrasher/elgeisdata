@@ -4,7 +4,8 @@
   "properties": {
     "color": "#cacabf",
     "description": "A shadowy complex which towers over the forests in southern East Taiga",
-    "name": "Minas Tirith"
+    "name": "Minas Tirith",
+    "nearestMajorCity": "pol_ny0qyyb4"
   },
   "geometry": {
     "type": "Polygon",
