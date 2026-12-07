@@ -20,11 +20,12 @@
       "label": "Color"
     },
     {
-      "type": "entities",
+      "type": "reference",
       "key": "nearestMajorCity",
       "label": "Nearest major city"
     }
   ],
+  "labelField": "name",
   "name": "STRVM cities",
   "titleField": "name"
 }
