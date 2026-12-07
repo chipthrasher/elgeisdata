@@ -4,7 +4,8 @@
   "properties": {
     "color": "#3567db",
     "description": "Roofed forest containing ancient structures from 2018. Hosts the Headquarters of the Prosperity League.",
-    "name": "Westproper"
+    "name": "Westproper",
+    "nearestMajorCity": "pol_6d4anpsw"
   },
   "geometry": {
     "type": "Polygon",
