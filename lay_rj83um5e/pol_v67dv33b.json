@@ -1,0 +1,21 @@
+{
+  "type": "Feature",
+  "id": "pol_v67dv33b",
+  "properties": {
+    "color": "#ff0000",
+    "description": "This is an obsidian blockage on the main Hyperbelt line within a Montrose claim",
+    "name": "Blockage on line"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [-1624, -254],
+        [-1624, -273],
+        [-1606, -272],
+        [-1606, -252],
+        [-1624, -254]
+      ]
+    ]
+  }
+}
