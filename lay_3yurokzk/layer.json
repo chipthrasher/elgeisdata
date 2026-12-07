@@ -5,11 +5,6 @@
   "fields": [
     {
       "type": "text",
-      "key": "name",
-      "label": "Name"
-    },
-    {
-      "type": "text",
       "key": "description",
       "label": "Description"
     },
@@ -23,6 +18,11 @@
       "type": "reference",
       "key": "nearestMainCity",
       "label": "Nearest main city"
+    },
+    {
+      "type": "text",
+      "key": "name",
+      "label": "Name"
     }
   ],
   "name": "STRVM cities",
