@@ -4,7 +4,8 @@
   "properties": {
     "color": "#8ecaee",
     "description": "Originally settled by the Gaels and then demarcated as part of the Sylvian Federal Province, the region became known as Etel Metsia when it was settled by refugees from the original Etel Metsia settlement in East Taiga in 2020.",
-    "name": "New Etel Metsia"
+    "name": "New Etel Metsia",
+    "nearestMajorCity": "pol_6d4anpsw"
   },
   "geometry": {
     "type": "Polygon",

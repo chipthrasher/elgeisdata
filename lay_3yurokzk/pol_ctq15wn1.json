@@ -3,7 +3,8 @@
   "id": "pol_ctq15wn1",
   "properties": {
     "color": "#00ffff",
-    "name": "Sylvistaadt"
+    "name": "Sylvistaadt",
+    "nearestMajorCity": "pol_6d4anpsw"
   },
   "geometry": {
     "type": "Polygon",

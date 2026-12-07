@@ -4,7 +4,8 @@
   "properties": {
     "color": "#966b0d",
     "description": "Former penal colony for \"remedial Rhettians\" in which to live, build and create without displeasing the Grand Rhett AbstractEgg with their antics. Now governed by FBIA34.",
-    "name": "Rhett Tropical"
+    "name": "Rhett Tropical",
+    "nearestMajorCity": "pol_6d4anpsw"
   },
   "geometry": {
     "type": "Polygon",

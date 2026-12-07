@@ -4,7 +4,8 @@
   "properties": {
     "color": "#cfcfcf",
     "description": "Destination hotel owned and operated by the Yothighs Family, tycoons whose fortunes come from ClapYoThighs' Raider Ale Company.",
-    "name": "Yothighs Estate"
+    "name": "Yothighs Estate",
+    "nearestMajorCity": "pol_6d4anpsw"
   },
   "geometry": {
     "type": "Polygon",

@@ -4,7 +4,8 @@
   "properties": {
     "color": "#966b0d",
     "description": "This is Rhett Island, an industrial wasteland home to many incredible cultural works of surrealist art including a full-scale Backrooms. Ruled by the Grand Rhett AbstractEgg from Rhett Castle.",
-    "name": "Rhett Island"
+    "name": "Rhett Island",
+    "nearestMajorCity": "pol_6d4anpsw"
   },
   "geometry": {
     "type": "Polygon",

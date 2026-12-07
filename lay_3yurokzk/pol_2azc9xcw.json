@@ -4,7 +4,8 @@
   "properties": {
     "color": "#00a854",
     "description": "Isle of a fierce ancient warrior people, Fianna, now governed and caretaken by Habit_Cat. Formerly inhabited by the Icedale Guild (who called it Dwarf Fortress) and New Arcadia. Containing the Dwarf island and Medoh portals.",
-    "name": "Fianna"
+    "name": "Fianna",
+    "nearestMajorCity": "pol_6d4anpsw"
   },
   "geometry": {
     "type": "Polygon",

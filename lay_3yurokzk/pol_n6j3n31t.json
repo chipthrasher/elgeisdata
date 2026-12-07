@@ -4,7 +4,8 @@
   "properties": {
     "color": "#36bdda",
     "description": "Hummite project to drain the ocean. The name is an acronym: \"Move Ocean So Etel Metsia is Secure\"",
-    "name": "Project M.O.S.E.S."
+    "name": "Project M.O.S.E.S.",
+    "nearestMajorCity": "pol_6d4anpsw"
   },
   "geometry": {
     "type": "Polygon",

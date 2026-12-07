@@ -4,7 +4,8 @@
   "properties": {
     "color": "#84ff84",
     "description": "Western Hummite settlement of incredible geopolitical significance. Built by argetlam04.",
-    "name": "Iris"
+    "name": "Iris",
+    "nearestMajorCity": "pol_6d4anpsw"
   },
   "geometry": {
     "type": "Polygon",

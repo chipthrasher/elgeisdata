@@ -4,7 +4,8 @@
   "properties": {
     "color": "#91ffff",
     "description": "Some of the most ancient surviving structures in Elgeis history, in 2018 home to the Icedale Guild faction who was critical in the Founding Period. Also hosts historic dwellings of the Water Boys / Trenchen.",
-    "name": "Icedale Guild"
+    "name": "Icedale Guild",
+    "nearestMajorCity": "pol_6d4anpsw"
   },
   "geometry": {
     "type": "Polygon",
