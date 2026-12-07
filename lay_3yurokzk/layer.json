@@ -18,8 +18,13 @@
       "description": "What color it is on the map",
       "key": "color",
       "label": "Color"
+    },
+    {
+      "type": "entities",
+      "key": "nearestMajorCity",
+      "label": "Nearest major city"
     }
   ],
   "name": "STRVM cities",
-  "titleField": "description"
+  "titleField": "name"
 }
