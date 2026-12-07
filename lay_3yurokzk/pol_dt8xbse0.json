@@ -4,7 +4,8 @@
   "properties": {
     "color": "#6b4ca4",
     "description": "Former Nyanian city",
-    "name": "New Bohdanburg"
+    "name": "New Bohdanburg",
+    "nearestMajorCity": "pol_6eq09ktj"
   },
   "geometry": {
     "type": "Polygon",

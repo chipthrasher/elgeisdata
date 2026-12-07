@@ -4,7 +4,8 @@
   "properties": {
     "color": "#9126e8",
     "description": "Niakitan is the successor city build on the ruins of Gateway, which was the first Nyanian Capital.",
-    "name": "Niakitan"
+    "name": "Niakitan",
+    "nearestMajorCity": "pol_6eq09ktj"
   },
   "geometry": {
     "type": "Polygon",
