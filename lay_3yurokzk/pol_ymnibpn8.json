@@ -4,7 +4,8 @@
   "properties": {
     "color": "#f7e9a3",
     "description": "The desert city of Dova",
-    "name": "Dova"
+    "name": "Dova",
+    "nearestMajorCity": "pol_6eq09ktj"
   },
   "geometry": {
     "type": "Polygon",
