@@ -4,8 +4,7 @@
   "properties": {
     "color": "#901c1a",
     "description": "The city of Gerrytown, home of the Gerryism religion",
-    "name": "Gerrytown",
-    "nearestMainCity": "pol_6eq09ktj"
+    "name": "Gerrytown"
   },
   "geometry": {
     "type": "Polygon",

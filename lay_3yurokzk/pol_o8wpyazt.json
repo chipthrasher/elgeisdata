@@ -4,8 +4,7 @@
   "properties": {
     "color": "#af3eb1",
     "description": "The combined area of the underground cities Oarth and New Oarth",
-    "name": "Oarth/New Oarth cave city",
-    "nearestMainCity": "pol_6eq09ktj"
+    "name": "Oarth/New Oarth cave city"
   },
   "geometry": {
     "type": "Polygon",

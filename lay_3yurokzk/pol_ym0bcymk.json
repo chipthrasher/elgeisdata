@@ -4,8 +4,7 @@
   "properties": {
     "color": "#4c763c",
     "description": "The swamp city of Riasc",
-    "name": "Riasc",
-    "nearestMainCity": "pol_6eq09ktj"
+    "name": "Riasc"
   },
   "geometry": {
     "type": "Polygon",

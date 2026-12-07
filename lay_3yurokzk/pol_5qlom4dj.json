@@ -4,8 +4,7 @@
   "properties": {
     "color": "#d1b1a1",
     "description": "The academy of magic and other studies in Northern STRVM",
-    "name": "Kitakafu",
-    "nearestMainCity": "pol_6eq09ktj"
+    "name": "Kitakafu"
   },
   "geometry": {
     "type": "Polygon",
