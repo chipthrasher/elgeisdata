@@ -4,7 +4,8 @@
   "properties": {
     "color": "#0f1ea3",
     "description": "Vailan Governmental University of the Liberal Arts, Dovan Desert",
-    "name": "VGULADD"
+    "name": "VGULADD",
+    "nearestMajorCity": "pol_6eq09ktj"
   },
   "geometry": {
     "type": "Polygon",
