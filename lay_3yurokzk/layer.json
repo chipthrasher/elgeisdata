@@ -5,7 +5,6 @@
   "fields": [
     {
       "type": "text",
-      "icon": "flag",
       "key": "name",
       "label": "Name"
     },
