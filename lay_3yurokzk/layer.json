@@ -18,6 +18,11 @@
       "description": "What color it is on the map",
       "key": "color",
       "label": "Color"
+    },
+    {
+      "type": "reference",
+      "key": "nearestMainCity",
+      "label": "Nearest main city"
     }
   ],
   "name": "STRVM cities",
