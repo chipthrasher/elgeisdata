@@ -4,7 +4,8 @@
   "properties": {
     "color": "#664c33",
     "description": "The former capital city of the Redania region",
-    "name": "Zolotow"
+    "name": "Zolotow",
+    "nearestMajorCity": "pol_rqp2rmqq"
   },
   "geometry": {
     "type": "Polygon",

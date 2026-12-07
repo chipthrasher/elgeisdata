@@ -4,7 +4,8 @@
   "properties": {
     "color": "#5f3cbe",
     "description": "This is an unnamed settlement created during the winter of year 2 in Vailan, southwest of Fjall.",
-    "name": "Unnamed settlement"
+    "name": "Unnamed settlement",
+    "nearestMajorCity": "pol_rqp2rmqq"
   },
   "geometry": {
     "type": "Polygon",

@@ -4,7 +4,8 @@
   "properties": {
     "color": "#3c48b9",
     "description": "A small settlement east of Fijal",
-    "name": "Arcadia"
+    "name": "Arcadia",
+    "nearestMajorCity": "pol_rqp2rmqq"
   },
   "geometry": {
     "type": "Polygon",

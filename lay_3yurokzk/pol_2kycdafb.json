@@ -4,7 +4,8 @@
   "properties": {
     "color": "#639419",
     "description": "Large city north of Fjall, formerly known as Bejrg",
-    "name": "Llyne"
+    "name": "Llyne",
+    "nearestMajorCity": "pol_rqp2rmqq"
   },
   "geometry": {
     "type": "Polygon",
