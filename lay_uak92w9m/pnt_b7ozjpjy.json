@@ -2,6 +2,7 @@
   "type": "Feature",
   "id": "pnt_b7ozjpjy",
   "properties": {
+    "color": "#1bed0c",
     "description": "The fourteenth TOB to be constructed",
     "name": "Drill Tower of Babel",
     "parkorChallenge": true

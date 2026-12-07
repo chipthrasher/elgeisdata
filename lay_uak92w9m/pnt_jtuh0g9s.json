@@ -2,6 +2,7 @@
   "type": "Feature",
   "id": "pnt_jtuh0g9s",
   "properties": {
+    "color": "#1bed0c",
     "description": "The fifth TOB to be constructed.",
     "name": "HOPE Tower of Babel",
     "parkorChallenge": true

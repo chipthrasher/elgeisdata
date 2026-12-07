@@ -2,6 +2,7 @@
   "type": "Feature",
   "id": "pnt_43noli4g",
   "properties": {
+    "color": "#1bed0c",
     "description": "The thirteenth TOB to be constructed",
     "name": "HAND Tower of Babel",
     "parkorChallenge": true

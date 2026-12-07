@@ -2,6 +2,7 @@
   "type": "Feature",
   "id": "pnt_piqv4po8",
   "properties": {
+    "color": "#1bed0c",
     "description": "The eleventh TOB to be constructed",
     "name": "NEST Tower of Babel"
   },
