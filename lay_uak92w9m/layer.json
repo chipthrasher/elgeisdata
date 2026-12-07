@@ -28,6 +28,7 @@
       "label": "Color"
     }
   ],
+  "labelField": "name",
   "name": "Towers of Babel",
   "titleField": "name"
 }
