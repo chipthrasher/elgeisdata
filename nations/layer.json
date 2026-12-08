@@ -1,0 +1,26 @@
+{
+  "id": "nations",
+  "description": "Nations and other political entities. Areas on any layer list them, and take their colors.",
+  "dimension": "overworld",
+  "fields": [
+    {
+      "type": "text",
+      "key": "name",
+      "label": "Name"
+    },
+    {
+      "type": "color",
+      "description": "Areas, points, and lines that list this nation are drawn in its color.",
+      "key": "color",
+      "label": "Color"
+    },
+    {
+      "type": "url",
+      "key": "wiki",
+      "label": "Wiki URL"
+    }
+  ],
+  "name": "Nations",
+  "official": true,
+  "titleField": "name"
+}
