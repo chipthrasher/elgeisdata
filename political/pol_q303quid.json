@@ -2,9 +2,9 @@
   "type": "Feature",
   "id": "pol_q303quid",
   "properties": {
-    "name": "Spoingus",
+    "entities": ["ent_n3fle3cl", "ent_eg58x41r"],
     "label": "",
-    "entities": ["ent_n3fle3cl"],
+    "name": "Spoingus",
     "notes": ""
   },
   "geometry": {
