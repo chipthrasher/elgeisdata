@@ -2,9 +2,9 @@
   "type": "Feature",
   "id": "pol_lij467do",
   "properties": {
-    "name": "Spoingus",
+    "entities": ["ent_ghto6e9j"],
     "label": "",
-    "entities": ["ent_n3fle3cl"],
+    "name": "Spoingus",
     "notes": ""
   },
   "geometry": {

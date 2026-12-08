@@ -2,9 +2,9 @@
   "type": "Feature",
   "id": "pol_8ccwx7at",
   "properties": {
-    "name": "Spoingus",
+    "entities": ["ent_ghto6e9j"],
     "label": "",
-    "entities": ["ent_n3fle3cl"],
+    "name": "Pixie Stix",
     "notes": ""
   },
   "geometry": {
