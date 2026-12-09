@@ -1,0 +1,14 @@
+{
+  "type": "Feature",
+  "id": "pnt_crb0f11l",
+  "properties": {
+    "color": "#1bed0c",
+    "description": "The nineteenth ToB to be constructed. Build around the remains of the Girth Tower within New Bohdanburg.",
+    "name": "Nyan Tower of Babel",
+    "parkorChallenge": true
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [176, -1856]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "Feature",
+  "id": "pnt_1efofc3s",
+  "properties": {
+    "color": "#ff0000",
+    "description": "Potential location of the Heat TOB",
+    "name": "Heat Tower to be"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [0, 5000]
+  }
+}

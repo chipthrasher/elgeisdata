@@ -1,0 +1,13 @@
+{
+  "type": "Feature",
+  "id": "pnt_xmdlnzha",
+  "properties": {
+    "color": "#ff0000",
+    "description": "Potential location of the More TOB. This would be the last of the fourth generation of ToB",
+    "name": "Fade Tower to be"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [-5000, 0]
+  }
+}

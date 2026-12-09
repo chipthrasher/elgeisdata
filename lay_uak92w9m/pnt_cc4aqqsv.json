@@ -1,0 +1,13 @@
+{
+  "type": "Feature",
+  "id": "pnt_cc4aqqsv",
+  "properties": {
+    "color": "#ff0000",
+    "description": "Potential location of the Work TOB",
+    "name": "Work Tower to be"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [-5000, -5000]
+  }
+}
