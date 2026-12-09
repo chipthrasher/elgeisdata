@@ -1,6 +1,6 @@
 {
   "id": "lay_uak92w9m",
-  "description": "Shows the locations of the various Towers of Babel (TOB) across the world",
+  "description": "Shows the locations of the various Towers of Babel (TOB) across the world. The Green towers are build in locations of significance. The white towers are build to mark world coordinates. The red towers are not yet constructed.",
   "dimension": "overworld",
   "fields": [
     {
