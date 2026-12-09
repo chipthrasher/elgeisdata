@@ -13,11 +13,6 @@
       "description": "Areas, points, and lines that list this nation are drawn in its color.",
       "key": "color",
       "label": "Color"
-    },
-    {
-      "type": "url",
-      "key": "wiki",
-      "label": "Wiki URL"
     }
   ],
   "name": "Nations",
