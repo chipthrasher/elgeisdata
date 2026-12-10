@@ -17,7 +17,7 @@
     },
     {
       "type": "flag",
-      "description": "Does this TOB contain a parkor challenge to reach it's peak",
+      "description": "This ToB contains a parkor challenge to reach it's peak.",
       "icon": "alert",
       "key": "parkorChallenge",
       "label": "Parkor Challenge"
