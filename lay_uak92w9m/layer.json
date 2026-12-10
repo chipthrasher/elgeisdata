@@ -18,7 +18,7 @@
     {
       "type": "flag",
       "description": "Does this TOB contain a parkor challenge to reach it's peak",
-      "icon": "aperture",
+      "icon": "alert",
       "key": "parkorChallenge",
       "label": "Parkor Challenge"
     },
