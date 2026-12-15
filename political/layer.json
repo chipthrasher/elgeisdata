@@ -17,11 +17,6 @@
       "label": "Political entity"
     },
     {
-      "type": "url",
-      "key": "wiki",
-      "label": "Wiki URL"
-    },
-    {
       "type": "text",
       "description": "Notes are shown in the directory, and are searchable.",
       "key": "notes",
