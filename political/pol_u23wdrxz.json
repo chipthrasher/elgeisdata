@@ -3,6 +3,7 @@
   "id": "pol_u23wdrxz",
   "properties": {
     "entities": ["ent_x7xntccx"],
+    "hidden": true,
     "label": "",
     "name": "Spoingus",
     "notes": ""
