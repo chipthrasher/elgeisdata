@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "id": "lin_v37ahd0z",
+  "properties": {
+    "color": "#a1c625",
+    "name": "Richard River"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [1305, 107],
+      [1301, 103],
+      [1267, 99],
+      [1261, 95],
+      [1261, 91],
+      [1255, 85],
+      [1253, 57],
+      [1235, 39],
+      [1245, 21]
+    ]
+  }
+}
