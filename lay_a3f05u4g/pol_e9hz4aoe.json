@@ -1,0 +1,24 @@
+{
+  "type": "Feature",
+  "id": "pol_e9hz4aoe",
+  "properties": {
+    "color": "#753f00",
+    "description": "It's been brown as long as we remember",
+    "name": "Rhett Island"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [-128, 388],
+        [-60, 584],
+        [-4, 686],
+        [-132, 922],
+        [-274, 934],
+        [-550, 772],
+        [-542, 546],
+        [-128, 388]
+      ]
+    ]
+  }
+}
