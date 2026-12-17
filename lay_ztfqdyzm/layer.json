@@ -20,6 +20,7 @@
       "label": "Color"
     }
   ],
+  "hoverLines": true,
   "name": "Corner to Corner by Road",
   "titleField": "name"
 }
