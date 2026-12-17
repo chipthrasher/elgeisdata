@@ -4,8 +4,8 @@
   "properties": {
     "entities": ["ent_s7c9igsq"],
     "label": "Goom.",
-    "name": "Goomlandia",
-    "notes": ""
+    "name": "Grooge Hound",
+    "notes": "Also known as the Gold Hound, this is one of the oldest & most classic pieces of industry in the world."
   },
   "geometry": {
     "type": "Polygon",
