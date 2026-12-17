@@ -2,9 +2,9 @@
   "type": "Feature",
   "id": "pol_66qae489",
   "properties": {
-    "name": "Banapo",
-    "label": "",
     "entities": ["ent_ppka60rp"],
+    "label": "Ban.",
+    "name": "Banapo",
     "notes": ""
   },
   "geometry": {
