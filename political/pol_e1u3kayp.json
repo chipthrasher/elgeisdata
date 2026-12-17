@@ -2,9 +2,9 @@
   "type": "Feature",
   "id": "pol_e1u3kayp",
   "properties": {
-    "name": "Cyberspire",
-    "label": "",
     "entities": ["ent_d1w9buvt"],
+    "label": "Cyb.",
+    "name": "Cyberspire",
     "notes": ""
   },
   "geometry": {
