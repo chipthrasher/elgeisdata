@@ -2,7 +2,7 @@
   "type": "Feature",
   "id": "pnt_l1ylp2fg",
   "properties": {
-    "entities": ["ent_dwyvzf20"],
+    "entities": ["ent_dwyvzf20", "ent_1cn6rylg"],
     "name": "Sacramento Business Center"
   },
   "geometry": {

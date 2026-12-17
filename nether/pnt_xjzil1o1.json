@@ -2,7 +2,7 @@
   "type": "Feature",
   "id": "pnt_xjzil1o1",
   "properties": {
-    "entities": ["ent_n3fle3cl"],
+    "entities": ["ent_x7xntccx", "ent_n3fle3cl"],
     "name": "Old Stoako"
   },
   "geometry": {

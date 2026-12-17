@@ -2,7 +2,7 @@
   "type": "Feature",
   "id": "pnt_21uy27q4",
   "properties": {
-    "entities": ["ent_n3fle3cl"],
+    "entities": ["ent_n3fle3cl", "ent_ghto6e9j"],
     "name": "Pixie Stix"
   },
   "geometry": {

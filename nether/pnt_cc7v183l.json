@@ -2,7 +2,7 @@
   "type": "Feature",
   "id": "pnt_cc7v183l",
   "properties": {
-    "entities": ["ent_dwyvzf20"],
+    "entities": ["ent_dwyvzf20", "ent_1cn6rylg"],
     "name": "Seicho Town"
   },
   "geometry": {

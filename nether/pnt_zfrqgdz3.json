@@ -2,7 +2,7 @@
   "type": "Feature",
   "id": "pnt_zfrqgdz3",
   "properties": {
-    "entities": ["ent_rdev9boq"],
+    "entities": ["ent_rdev9boq", "ent_aco86z93"],
     "name": "Astria"
   },
   "geometry": {

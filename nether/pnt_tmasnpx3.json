@@ -3,8 +3,9 @@
   "id": "pnt_tmasnpx3",
   "properties": {
     "description": "Schevakia's capital",
-    "entities": ["ent_eg58x41r"],
+    "entities": ["ent_ovudy630"],
     "name": "Schenektengrad",
+    "national": true,
     "wiki": "https://wiki.elgeis.com/wiki/Schevakia"
   },
   "geometry": {

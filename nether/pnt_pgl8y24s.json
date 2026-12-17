@@ -2,7 +2,7 @@
   "type": "Feature",
   "id": "pnt_pgl8y24s",
   "properties": {
-    "entities": ["ent_n3fle3cl"],
+    "entities": ["ent_n3fle3cl", "ent_x7xntccx"],
     "name": "Dingus Province"
   },
   "geometry": {

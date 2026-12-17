@@ -2,7 +2,7 @@
   "type": "Feature",
   "id": "pnt_qelnq8ni",
   "properties": {
-    "entities": ["ent_dwyvzf20"],
+    "entities": ["ent_dwyvzf20", "ent_1cn6rylg"],
     "name": "Hightower"
   },
   "geometry": {
