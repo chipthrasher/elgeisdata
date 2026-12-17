@@ -1,0 +1,16 @@
+{
+  "type": "Feature",
+  "id": "lin_kdtomhwe",
+  "properties": {
+    "color": "#ff0000",
+    "description": "Normally you go through the woods here",
+    "name": "BIC Waterway"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [518, 1241],
+      [669, 1127]
+    ]
+  }
+}

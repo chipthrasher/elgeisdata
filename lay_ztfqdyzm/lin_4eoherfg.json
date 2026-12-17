@@ -1,0 +1,16 @@
+{
+  "type": "Feature",
+  "id": "lin_4eoherfg",
+  "properties": {
+    "color": "#ff0000",
+    "description": "Ice and water, no roads",
+    "name": "Vladivostok Ocean"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [1179, 1576],
+      [1481, 1603]
+    ]
+  }
+}

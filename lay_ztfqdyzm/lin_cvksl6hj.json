@@ -1,0 +1,16 @@
+{
+  "type": "Feature",
+  "id": "lin_cvksl6hj",
+  "properties": {
+    "color": "#ff0000",
+    "description": "in the road",
+    "name": "Small Break"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [2031, 2232],
+      [2021, 2261]
+    ]
+  }
+}

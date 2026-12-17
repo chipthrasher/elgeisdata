@@ -1,0 +1,16 @@
+{
+  "type": "Feature",
+  "id": "lin_7oeztjc1",
+  "properties": {
+    "color": "#ff0000",
+    "description": "I'm not aware of a road here",
+    "name": "North Schevakian Mountain Pass"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [166, 1043],
+      [176, 1142]
+    ]
+  }
+}
