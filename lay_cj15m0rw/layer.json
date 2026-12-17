@@ -1,0 +1,26 @@
+{
+  "id": "lay_cj15m0rw",
+  "description": "Rivers, creeks, and loops, traced along the water.",
+  "dimension": "overworld",
+  "fields": [
+    {
+      "type": "text",
+      "key": "name",
+      "label": "Name"
+    },
+    {
+      "type": "text",
+      "key": "description",
+      "label": "Description"
+    },
+    {
+      "type": "color",
+      "description": "What color it is on the map",
+      "key": "color",
+      "label": "Color"
+    }
+  ],
+  "hoverLines": true,
+  "name": "Hydrology",
+  "titleField": "name"
+}
