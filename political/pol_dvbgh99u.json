@@ -2,10 +2,9 @@
   "type": "Feature",
   "id": "pol_dvbgh99u",
   "properties": {
-    "name": "Montrose",
     "label": "",
-    "entities": ["ent_7fj4s2t6"],
-    "notes": ""
+    "name": "Aetergarten",
+    "notes": "Pls add Livonia to the political map and add this as a territory of it"
   },
   "geometry": {
     "type": "Polygon",
