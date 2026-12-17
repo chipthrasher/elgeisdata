@@ -2,9 +2,9 @@
   "type": "Feature",
   "id": "pol_1gnlfegs",
   "properties": {
-    "name": "Zaraque",
-    "label": "",
     "entities": ["ent_koee0je5"],
+    "label": "",
+    "name": "The Aquila",
     "notes": ""
   },
   "geometry": {

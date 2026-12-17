@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "id": "pol_nojqti8f",
+  "properties": {
+    "entities": ["ent_yb13m4rc"],
+    "label": "",
+    "name": "Kuekilu",
+    "notes": ""
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [5500, 1182],
+        [5500, 958],
+        [5496, 956],
+        [5496, 1183],
+        [5500, 1182]
+      ]
+    ]
+  }
+}
