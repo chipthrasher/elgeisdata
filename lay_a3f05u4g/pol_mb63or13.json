@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "id": "pol_mb63or13",
+  "properties": {
+    "color": "#c7c7c7",
+    "description": "Home to Fianna",
+    "name": "Dwarf Island"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [-146, 346],
+        [-4, 536],
+        [310, 422],
+        [166, 138],
+        [-132, 206],
+        [-146, 346]
+      ]
+    ]
+  }
+}
