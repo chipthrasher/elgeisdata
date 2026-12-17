@@ -2,9 +2,9 @@
   "type": "Feature",
   "id": "pol_k1269yns",
   "properties": {
-    "name": "Cyberspire",
-    "label": "",
     "entities": ["ent_d1w9buvt"],
+    "label": "",
+    "name": "Cyberspire",
     "notes": ""
   },
   "geometry": {
@@ -15,8 +15,8 @@
         [3310, 5362],
         [3288, 5418],
         [3284, 5446],
-        [3286, 5496],
-        [3541, 5496],
+        [3286, 5500],
+        [3541, 5500],
         [3541, 5488],
         [3533, 5478],
         [3527, 5442],

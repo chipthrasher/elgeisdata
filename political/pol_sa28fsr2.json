@@ -2,9 +2,9 @@
   "type": "Feature",
   "id": "pol_sa28fsr2",
   "properties": {
-    "name": "Cyberspire",
-    "label": "",
     "entities": ["ent_d1w9buvt"],
+    "label": "",
+    "name": "Cyberspire",
     "notes": ""
   },
   "geometry": {
@@ -122,8 +122,8 @@
         [-1663, 5436],
         [-1673, 5452],
         [-1699, 5474],
-        [-1699, 5496],
-        [1499, 5496],
+        [-1699, 5500],
+        [1499, 5500],
         [1495, 5468],
         [1481, 5436],
         [1479, 5418],
