@@ -8,7 +8,7 @@
   "geometry": {
     "type": "LineString",
     "coordinates": [
-      [100, -500],
+      [100, -600],
       [100, 700]
     ]
   }
