@@ -2,9 +2,9 @@
   "type": "Feature",
   "id": "pol_xu54mivm",
   "properties": {
-    "name": "Emeraldia",
-    "label": "",
     "entities": ["ent_edapiu8h"],
+    "label": "",
+    "name": "Emeraldia",
     "notes": ""
   },
   "geometry": {
@@ -97,8 +97,8 @@
           [-2152, 5454],
           [-2156, 5478],
           [-2180, 5484],
-          [-2192, 5496],
-          [-1699, 5496],
+          [-2192, 5500],
+          [-1699, 5500],
           [-1699, 5474],
           [-1673, 5452],
           [-1663, 5436],
