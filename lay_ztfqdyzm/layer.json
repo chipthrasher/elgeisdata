@@ -1,7 +1,7 @@
 {
   "id": "lay_ztfqdyzm",
   "defaultColor": "#04ff00",
-  "description": "The challenge is to get across the world by road. How far can you go?",
+  "description": "The challenge is to get across the world ONLY by navigable roads. No swimming, no going underground. If you build a road, you must respect the land. How far can you go?",
   "dimension": "overworld",
   "fields": [
     {
