@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "id": "pol_20x34wqy",
+  "properties": {
+    "color": "#ffffff",
+    "description": "This was once just a corner of the world!",
+    "name": "Polaris"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [-3400, 2372],
+        [-3396, 3444],
+        [-2072, 3444],
+        [-2148, 2768],
+        [-2916, 2472],
+        [-3400, 2372]
+      ]
+    ]
+  }
+}
