@@ -2,9 +2,9 @@
   "type": "Feature",
   "id": "pol_te25sq8w",
   "properties": {
-    "name": "Wohlstand",
-    "label": "",
     "entities": ["ent_pm22mu14"],
+    "label": "",
+    "name": "Baguette & Inquisition",
     "notes": ""
   },
   "geometry": {
