@@ -2,10 +2,10 @@
   "type": "Feature",
   "id": "pol_gabfytdy",
   "properties": {
-    "name": "STRUM",
-    "label": "",
     "entities": ["ent_eg58x41r"],
-    "notes": ""
+    "label": "",
+    "name": "East Taiga",
+    "notes": "An area originally developed by coolnut10"
   },
   "geometry": {
     "type": "Polygon",
