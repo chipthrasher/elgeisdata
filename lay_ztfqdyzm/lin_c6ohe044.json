@@ -1,0 +1,26 @@
+{
+  "type": "Feature",
+  "id": "lin_c6ohe044",
+  "properties": {
+    "description": "This segment ENDS in the Schevakian mountains!",
+    "name": "RSvakia"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [201, 632],
+      [200, 666],
+      [174, 666],
+      [172, 810],
+      [209, 810],
+      [210, 906],
+      [204, 906],
+      [204, 941],
+      [212, 949],
+      [213, 989],
+      [179, 1022],
+      [179, 1031],
+      [166, 1043]
+    ]
+  }
+}
