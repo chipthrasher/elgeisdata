@@ -2,9 +2,9 @@
   "type": "Feature",
   "id": "pol_tn8kah22",
   "properties": {
-    "name": "Kseniya",
-    "label": "",
     "entities": ["ent_v5nn0124"],
+    "label": "Ksen.",
+    "name": "Kseniya",
     "notes": ""
   },
   "geometry": {

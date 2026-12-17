@@ -2,9 +2,9 @@
   "type": "Feature",
   "id": "pol_vrg97dah",
   "properties": {
-    "name": "Wohlstand",
-    "label": "",
     "entities": ["ent_pm22mu14"],
+    "label": "Wohl.",
+    "name": "Wohlstand",
     "notes": ""
   },
   "geometry": {
