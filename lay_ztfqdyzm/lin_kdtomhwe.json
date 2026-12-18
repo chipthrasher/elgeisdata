@@ -2,14 +2,29 @@
   "type": "Feature",
   "id": "lin_kdtomhwe",
   "properties": {
-    "color": "#ff0000",
+    "color": "#ffdd00",
     "description": "Normally you go through the woods here",
-    "name": "BIC Waterway"
+    "name": "BIC Waterway Plan"
   },
   "geometry": {
     "type": "LineString",
     "coordinates": [
       [518, 1241],
+      [528, 1257],
+      [544, 1257],
+      [560, 1262],
+      [573, 1253],
+      [572, 1233],
+      [575, 1217],
+      [582, 1201],
+      [595, 1192],
+      [610, 1191],
+      [623, 1185],
+      [634, 1179],
+      [636, 1166],
+      [636, 1154],
+      [646, 1145],
+      [654, 1132],
       [669, 1127]
     ]
   }
