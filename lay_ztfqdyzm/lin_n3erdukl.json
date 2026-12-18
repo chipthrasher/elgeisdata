@@ -1,0 +1,15 @@
+{
+  "type": "Feature",
+  "id": "lin_n3erdukl",
+  "properties": {
+    "color": "#ff0000",
+    "name": "New Bamboo Bridge"
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [-3610, -2763],
+      [-3611, -2685]
+    ]
+  }
+}
